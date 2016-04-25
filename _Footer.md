@@ -1,0 +1,1 @@
+Developped by INSA Rouen students for Creative Data (https://www.creativedata.fr/).
