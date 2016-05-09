@@ -13,6 +13,6 @@ The general way to solve a optimization problem using SparkOR is quite simple. H
 In this example, we will learn how to solve a linear optimization problem of the form _min(c'x)_ under the constraints _Ax = b and x > 0_
 
 First, you have to create a new *LinearOptimizationProblem*
-```java
+```scala
 var problem = new LinearOptimizationProblem()
 ```
