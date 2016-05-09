@@ -10,4 +10,4 @@ Are you a simple ***user*** ? You can check out the [examples](https://github.co
 Do you want to ***contribute*** ? You can learn how to do this [here](https://github.com/saagie/spark-or/wiki/Contributing).
 
 
-You can also read about the [Architecture](https://github.com/saagie/spark-or/wiki/Architecture) of ***SparkOR*** to understand how it is organized.
+You can also read about the [architecture](https://github.com/saagie/spark-or/wiki/Architecture) of ***SparkOR*** to understand how it is organized.
