@@ -5,7 +5,7 @@ Welcome to the SparkOR wiki!
 
 Should anything else be here? Add it (either here or in another page)!
 
-Are you a simple ***user*** ? You can check out the [examples](https://github.com/saagie/spark-or/wiki/Example) and the [documentation](https://github.com/saagie/spark-or/wiki/Documentation).
+Are you a simple ***user*** ? You can check out the [examples](https://github.com/saagie/spark-or/wiki/Examples) and the [documentation](https://github.com/saagie/spark-or/wiki/Documentation).
 
 Do you want to ***contribute*** ? You can learn how to do this [here](https://github.com/saagie/spark-or/wiki/Contributing).
 
