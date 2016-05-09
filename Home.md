@@ -1,7 +1,4 @@
-SparkOR
-=========
-
-Welcome to the SparkOR wiki!
+## Welcome to the SparkOR wiki!
 
 Want to learn more about **SparkOR**? You can check out the [[examples|Examples]] and the [[documentation|Documentation]].
 
