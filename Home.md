@@ -1,6 +1,6 @@
 ## Welcome to the SparkOR wiki!
 
-Want to learn more about **SparkOR**? You can check out the [[examples|Examples]] and the [[documentation|Documentation]].
+Want to learn more about **SparkOR**? You can check out the [[examples|Examples]] and the [documentation](http://saagie.github.io/spark-or/#package).
 
 Wish to contribute? You can learn how to do this [[here|Contributing]].
 
