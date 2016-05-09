@@ -1,5 +1,4 @@
-Architecture
-=============
+# Architecture
 
 The following diagram presents the architecture of ***SparkOR***:
 
