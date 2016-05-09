@@ -7,5 +7,4 @@ Want to learn more about Spark OR? You can check out the [[examples|Examples]] a
 
 Wish to contribute? You can learn how to do this [[here|Contributing]].
 
-
-You can also read about the [[architecture|Architecture]] of ***SparkOR*** to understand how it is organized.
+You can also read about the [[architecture|Architecture]] of SparkOR to understand how it is organized.
